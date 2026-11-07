@@ -2,7 +2,6 @@
 
 # Snake is supposed to contain information about the coordinates of the body 
 
-
 # Let's start with a 10x10 grid made by rows (0,9) and cols (0,9)
 
 # body = [(3,5),(4,5),(5,5)] #Maybe we can add starting coordinates default length = 3 units and it moves right
@@ -63,6 +62,15 @@ class Snake:
             self.dxn = key
 
 
+class Food:
+
+    def __init__(self,pos,points,growth):
+
+        self.pos = pos
+
+        self.points = points
+
+        self.growth = growth
 
 if __name__ == "__main__":
 
