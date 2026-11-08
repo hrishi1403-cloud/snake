@@ -1,5 +1,3 @@
-
-
 # Snake is supposed to contain information about the coordinates of the body 
 
 # Let's start with a 10x10 grid made by rows (0,9) and cols (0,9)
